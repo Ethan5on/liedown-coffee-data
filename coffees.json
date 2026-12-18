@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01 01:35",
+ "updated": "2026-12-18 13:00",
  "coffees": [
   {
    "id": "primrose",
@@ -250,48 +250,6 @@
    "producer": "Smallholders",
    "altitude": "1,510–1,950m",
    "variety": "Bourbon",
-   "process": "Washed",
-   "process_ko": "워시드",
-   "harvest": "2026"
-  },
-  {
-   "id": "coral-haze",
-   "kind": "bean",
-   "section": "filter",
-   "sort": 0,
-   "name": "Coral Haze",
-   "name_ko": "코랄 헤이즈",
-   "acidity": 3,
-   "color": "#D79686",
-   "notes": [
-    "Apricot",
-    "Tropical Fruit",
-    "Soft"
-   ],
-   "notes_ko": [
-    "살구",
-    "열대과일",
-    "Soft"
-   ],
-   "label": "",
-   "label_ko": "",
-   "status": "online",
-   "store_url": "https://smartstore.naver.com/liedown/products/13665017469",
-   "photo_url": "https://raw.githubusercontent.com/Ethan5on/liedown-coffee-data/main/photos/coral-haze.jpg?v=1795350695",
-   "scores": {
-    "acidity": 3,
-    "sweetness": 4,
-    "flavor": 4,
-    "body": 3,
-    "clean_cup": 4
-   },
-   "origin": "Papua New Guinea",
-   "origin_ko": "파푸아뉴기니",
-   "region": "Eastern Highlands",
-   "farm": "Kesonga Ax",
-   "producer": "Village Smallholders",
-   "altitude": "1,750–1,930m",
-   "variety": "Bourbon, Arusha",
    "process": "Washed",
    "process_ko": "워시드",
    "harvest": "2026"
@@ -672,6 +630,48 @@
    "variety": "Kurume, Dega",
    "process": "Natural Swiss Water Decaf",
    "process_ko": "내추럴 스위스 워터 디카페인",
+   "harvest": "2026"
+  },
+  {
+   "id": "coral-haze",
+   "kind": "bean",
+   "section": "filter",
+   "sort": 0,
+   "name": "Coral Haze",
+   "name_ko": "코랄 헤이즈",
+   "acidity": 3,
+   "color": "#D79686",
+   "notes": [
+    "Apricot",
+    "Tropical Fruit",
+    "Soft"
+   ],
+   "notes_ko": [
+    "살구",
+    "열대과일",
+    "Soft"
+   ],
+   "label": "",
+   "label_ko": "",
+   "status": "soldout",
+   "store_url": "",
+   "photo_url": "https://raw.githubusercontent.com/Ethan5on/liedown-coffee-data/main/photos/coral-haze.jpg?v=1795350695",
+   "scores": {
+    "acidity": 3,
+    "sweetness": 4,
+    "flavor": 4,
+    "body": 3,
+    "clean_cup": 4
+   },
+   "origin": "Papua New Guinea",
+   "origin_ko": "파푸아뉴기니",
+   "region": "Eastern Highlands",
+   "farm": "Kesonga Ax",
+   "producer": "Village Smallholders",
+   "altitude": "1,750–1,930m",
+   "variety": "Bourbon, Arusha",
+   "process": "Washed",
+   "process_ko": "워시드",
    "harvest": "2026"
   },
   {
