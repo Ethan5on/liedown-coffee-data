@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-18 13:00",
+ "updated": "2026-12-29 12:46",
  "coffees": [
   {
    "id": "primrose",
@@ -381,48 +381,6 @@
    "harvest": "2026"
   },
   {
-   "id": "granita",
-   "kind": "bean",
-   "section": "filter",
-   "sort": 0,
-   "name": "Granita",
-   "name_ko": "그라니타",
-   "acidity": 4,
-   "color": "#944159",
-   "notes": [
-    "Plum",
-    "Orange",
-    "Pineapple"
-   ],
-   "notes_ko": [
-    "자두",
-    "오렌지",
-    "파인애플"
-   ],
-   "label": "",
-   "label_ko": "",
-   "status": "online",
-   "store_url": "https://smartstore.naver.com/liedown/products/13665004110",
-   "photo_url": "https://raw.githubusercontent.com/Ethan5on/liedown-coffee-data/main/photos/granita.jpg?v=1795350849",
-   "scores": {
-    "acidity": 4,
-    "sweetness": 5,
-    "flavor": 5,
-    "body": 4,
-    "clean_cup": 4
-   },
-   "origin": "Ethiopia",
-   "origin_ko": "에티오피아",
-   "region": "Guji, Oromia",
-   "farm": "Gogugu",
-   "producer": "SNAP Specialty Coffee",
-   "altitude": "2,100–2,300m",
-   "variety": "74110, 74158, 74112",
-   "process": "Natural",
-   "process_ko": "내추럴",
-   "harvest": "2026"
-  },
-  {
    "id": "sunset-purple",
    "kind": "bean",
    "section": "filter",
@@ -630,6 +588,48 @@
    "variety": "Kurume, Dega",
    "process": "Natural Swiss Water Decaf",
    "process_ko": "내추럴 스위스 워터 디카페인",
+   "harvest": "2026"
+  },
+  {
+   "id": "granita",
+   "kind": "bean",
+   "section": "filter",
+   "sort": 0,
+   "name": "Granita",
+   "name_ko": "그라니타",
+   "acidity": 4,
+   "color": "#944159",
+   "notes": [
+    "Plum",
+    "Orange",
+    "Pineapple"
+   ],
+   "notes_ko": [
+    "자두",
+    "오렌지",
+    "파인애플"
+   ],
+   "label": "",
+   "label_ko": "",
+   "status": "lowstock",
+   "store_url": "https://smartstore.naver.com/liedown/products/13665004110",
+   "photo_url": "https://raw.githubusercontent.com/Ethan5on/liedown-coffee-data/main/photos/granita.jpg?v=1795350849",
+   "scores": {
+    "acidity": 4,
+    "sweetness": 5,
+    "flavor": 5,
+    "body": 4,
+    "clean_cup": 4
+   },
+   "origin": "Ethiopia",
+   "origin_ko": "에티오피아",
+   "region": "Guji, Oromia",
+   "farm": "Gogugu",
+   "producer": "SNAP Specialty Coffee",
+   "altitude": "2,100–2,300m",
+   "variety": "74110, 74158, 74112",
+   "process": "Natural",
+   "process_ko": "내추럴",
    "harvest": "2026"
   },
   {
